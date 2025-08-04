@@ -1,0 +1,14 @@
+{
+  "squats": {
+    "total_reps": 14,
+    "good_form_reps": 0,
+    "common_issues": []
+  },
+  "pushups": {
+    "total_reps": 85,
+    "good_form_reps": 1,
+    "common_issues": [
+      "BODY_LINE_BREAK"
+    ]
+  }
+}
